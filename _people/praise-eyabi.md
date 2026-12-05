@@ -42,7 +42,7 @@ Praise Eyabi is a second-year graduate student in the MA in Communication progra
     <div class="research-chips">
       <span class="chip chip-orange">Health communication</span>
       <span class="chip chip-purple">Emotion</span>
-      <span class="chip chip-purple">Humor</span>
+      <span class="chip chip-blue">Humor</span>
     </div>
   </div>
 
