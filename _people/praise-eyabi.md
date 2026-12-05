@@ -33,7 +33,7 @@ layout: single
   <div class="pcp-section">
     <h2 class="pcp-section-title">Bio</h2>
     <p class="pcp-bio">
-Praise Eyabi is a second-year graduate student in the MA in Communication program at Clemson University.
+Praise Eyabi is a second-year graduate student in the MA in Communication program at Clemson University. Her reseach focuses on the effects of humor appeals on mental health help-seeking among college students.
       </p>
   </div>
 
@@ -42,6 +42,7 @@ Praise Eyabi is a second-year graduate student in the MA in Communication progra
     <div class="research-chips">
       <span class="chip chip-orange">Health communication</span>
       <span class="chip chip-purple">Emotion</span>
+      <span class="chip chip-purple">Humor</span>
     </div>
   </div>
 
